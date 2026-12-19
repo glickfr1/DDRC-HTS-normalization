@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "DDRC HTS Normalization Tool"
+abstract: >-
+  A command-line Python tool that converts raw plate-reader output into
+  normalized, analysis-ready high-throughput screening results with plate-level
+  quality control. Calculates percent inhibition, plate-based and run-based
+  z-scores, and Z-prime factors, and carries compound identifiers and chemical
+  structures through to the output.
+type: software
+authors:
+  - family-names: Larson
+    given-names: Chloe
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+  - family-names: Curreli
+    given-names: Francesca
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+  - family-names: Carvallo-Torres
+    given-names: Loreto
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+  - family-names: Glickman
+    given-names: J. Fraser
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    email: fglickman@rockefeller.edu
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+repository-code: "https://github.com/glickfr1/DDRC-HTS-normalization"
+url: "https://www.rockefeller.edu/ddrc/data-analysis-tools/"
+version: "1.0.0"
+date-released: "2026-09-08"
+license: CC-BY-NC-ND-4.0
+keywords:
+  - high-throughput screening
+  - drug discovery
+  - data normalization
+  - quality control
+  - Z-prime factor
+  - cheminformatics
+identifiers:
+  - type: other
+    value: "RRID:SCR_020985"
+    description: "Fisher Drug Discovery Resource Center, The Rockefeller University"

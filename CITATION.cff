@@ -30,7 +30,9 @@ repository-code: "https://github.com/glickfr1/DDRC-HTS-normalization"
 url: "https://www.rockefeller.edu/ddrc/data-analysis-tools/"
 version: "1.0.0"
 date-released: "2026-09-08"
-license: CC-BY-NC-ND-4.0
+# PolyForm Noncommercial 1.0.0 has no SPDX identifier, so `license-url` is used
+# in place of `license`. Both are valid CFF 1.2.0 fields.
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
 keywords:
   - high-throughput screening
   - drug discovery

@@ -28,8 +28,8 @@ authors:
     # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
 repository-code: "https://github.com/glickfr1/DDRC-HTS-normalization"
 url: "https://www.rockefeller.edu/ddrc/data-analysis-tools/"
-version: "1.0.0"
-date-released: "2026-09-08"
+version: "1.0.1"
+date-released: "2026-12-18"
 # PolyForm Noncommercial 1.0.0 has no SPDX identifier, so `license-url` is used
 # in place of `license`. Both are valid CFF 1.2.0 fields.
 license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
@@ -40,7 +40,14 @@ keywords:
   - quality control
   - Z-prime factor
   - cheminformatics
+doi: "10.5281/zenodo.25402134"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25402134"
+    description: "Concept DOI; always resolves to the latest archived version"
+  - type: doi
+    value: "10.5281/zenodo.25402135"
+    description: "Version DOI for v1.0.1"
   - type: other
     value: "RRID:SCR_020985"
     description: "Fisher Drug Discovery Resource Center, The Rockefeller University"

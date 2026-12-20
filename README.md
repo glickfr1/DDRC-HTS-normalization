@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25402134.svg)](https://doi.org/10.5281/zenodo.25402134)
 
-Developed by Chloe Larson, Francesca Curreli, Loreto Carvallo-Torres, and J. Fraser Glickman for drug-discovery and high-throughput screening workflows at the Fisher Drug Discovery Resource Center (DDRC), The Rockefeller University.
+Developed by Chloe Larson, Francesca Curreli, Loreto Carvallo Torres, and J. Fraser Glickman for drug-discovery and high-throughput screening workflows at the Fisher Drug Discovery Resource Center (DDRC), The Rockefeller University.
 
 Copyright © 2026 The Rockefeller University.
 
@@ -324,7 +324,7 @@ you can ask an AI coding assistant such as ChatGPT to modify the script. A usefu
 
 If this software contributes to your work, please cite it. A suggested methods sentence:
 
-> Screening data were normalized using the DDRC HTS Normalization Tool (Larson C, Curreli F, Carvallo-Torres L, Glickman JF; Fisher Drug Discovery Resource Center, The Rockefeller University; RRID:SCR_020985), DOI [10.5281/zenodo.25402134](https://doi.org/10.5281/zenodo.25402134).
+> Screening data were normalized using the DDRC HTS Normalization Tool (Larson C, Curreli F, Carvallo Torres L, Glickman JF; Fisher Drug Discovery Resource Center, The Rockefeller University; RRID:SCR_020985), DOI [10.5281/zenodo.25402134](https://doi.org/10.5281/zenodo.25402134).
 
 The DOI above is the concept DOI: it always resolves to the most recent archived version, and each release also has its own version DOI.
 
